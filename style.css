@@ -1,0 +1,10 @@
+body {
+    background-color: rgb(35, 219, 219);
+}
+
+h3 {
+    color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font: size 36px;
+    text-align: center;
+}
